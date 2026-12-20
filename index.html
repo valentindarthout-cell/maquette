@@ -228,8 +228,8 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
   var n=g('n'),v=g('v'),t=g('t').replace(/[^0-9+ ]/g,''),p=g('p');
   var GC='valentinmaquette';/* code GoatCounter, ex. 'monsite' */
   function slug(s){return (s||'inconnu').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)}
-  function hit(path,ev){if(!GC||!window.goatcounter||!window.goatcounter.count)return;try{window.goatcounter.count({path:path,title:n||'inconnu',event:!!ev})}catch(e){}}
-  if(GC){window.goatcounter={no_onload:true};var gs=document.createElement('script');gs.async=true;gs.src='https://gc.zgo.at/count.js';gs.setAttribute('data-goatcounter','https://'+GC+'.goatcounter.com/count');gs.onload=function(){hit('/vue/'+slug(n))};document.head.appendChild(gs);
+  function hit(path,ev){if(!GC)return;try{var i=new Image();i.src='https://'+GC+'.goatcounter.com/count?p='+encodeURIComponent(path)+'&t='+encodeURIComponent(n||'inconnu')+'&r='+encodeURIComponent(document.referrer||'')+'&s='+[screen.width,screen.height,window.devicePixelRatio||1].join(',')+(ev?'&e=true':'')+'&rnd='+Math.random().toString(36).slice(2)}catch(e){}}
+  if(GC){hit('/vue/'+slug(n));
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var hr=a.getAttribute('href')||'';if(hr.indexOf('tel:')===0)hit('/clic-appel/'+slug(n),true);else if(hr.indexOf('sms:')===0)hit('/clic-sms/'+slug(n),true);else if(a.type==='submit')hit('/demande-devis/'+slug(n),true)});}
 
   var s=list('s',['Dépannage urgent','Fuites et réparations','Chauffe-eau','Salle de bain']);
