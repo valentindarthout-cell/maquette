@@ -48,6 +48,7 @@ h2{margin:0 0 8px;font-size:clamp(23px,3.6vw,32px);letter-spacing:-.01em}
 .plan li{padding:5px 0 5px 26px;position:relative;font-size:15px}
 .plan li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
 .fine{font-size:13px;color:var(--mut)}
+/* maquette */
 .stage{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;align-items:start}
 @media(max-width:860px){.stage{grid-template-columns:1fr}}
 .browser{background:#fff;border-radius:16px;border:1px solid #d5deea;overflow:hidden;box-shadow:0 18px 44px #12203a22}
@@ -94,17 +95,40 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;backdrop-filter:blur(8px);border-top:1px solid #e1e8f0;padding:10px;display:flex;gap:8px;justify-content:center;z-index:9}
 .sticky a{flex:1;max-width:220px;text-align:center;padding:12px}
 @media(min-width:760px){.sticky{display:none}footer{padding-bottom:30px}}
+
+.pain{display:grid;gap:12px;margin-top:18px}
+.pr{display:grid;grid-template-columns:1fr;gap:0;border:1px solid #e3e8ef;border-radius:14px;overflow:hidden;background:#fff}
+.pr .p,.pr .s{padding:14px 16px;font-size:15px;line-height:1.45}
+.pr .p{background:#fff5f4;color:#8a2a1f}
+.pr .s{background:#f0f8f3;color:#14532d}
+.pr b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px;opacity:.75}
+.calc{margin-top:18px;padding:16px 18px;border-radius:14px;background:#0b5cab;color:#fff;font-size:16px;line-height:1.5}
+.calc small{display:block;margin-top:6px;opacity:.8;font-size:12px}
+@media(min-width:700px){.pr{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 
 <div class="hero"><div class="wrap">
   <span class="tag" id="tag">Une proposition préparée pour vous</span>
-  <h1 id="h1">Plus de demandes de devis, <em>sans courir après le téléphone.</em></h1>
-  <p id="sub">Je crée votre site de plombier, je vous envoie chaque demande directement sur votre téléphone, et vous gardez tout dans un seul tableau de bord.</p>
+  <h1 id="h1">Un appel manqué, c'est un chantier <em>qui part chez le voisin.</em></h1>
+  <p id="sub">Quand vous êtes sous un évier, vous ne pouvez pas décrocher. Je crée votre site de plombier : chaque demande arrive tout de suite sur votre téléphone, rien ne se perd, et vous rappelez avant la concurrence.</p>
   <div class="btns"><a class="btn b1" href="#maquette">Voir mon site →</a><a class="btn b2" href="#offre">Comprendre l'offre</a></div>
   <div class="free">1er mois offert · sans engagement · résiliable à tout moment</div>
 </div></div>
+
+<section id="probleme"><div class="wrap">
+  <h2>Je connais votre quotidien</h2>
+  <p class="lead">Technicien, commercial, secrétaire, comptable : vous faites tout, seul ou presque. Voici ce que j'enlève de vos épaules.</p>
+  <div class="pain">
+    <div class="pr"><div class="p"><b>Vous êtes en intervention</b>Le téléphone sonne, vous ne pouvez pas décrocher. Le client appelle le suivant, et vous ne le saurez jamais.</div><div class="s"><b>Ce que ça devient</b>Le client laisse sa demande en 30 secondes sur votre site, et vous recevez aussitôt une alerte SMS / WhatsApp. Avec l'assistant IA (sur demande), il décroche à votre place et note le besoin.</div></div>
+    <div class="pr"><div class="p"><b>Le client appelle plusieurs plombiers</b>Celui qui répond le premier décroche souvent le chantier.</div><div class="s"><b>Ce que ça devient</b>Vous êtes prévenu tout de suite, avec le besoin et le numéro : vous rappelez avant la concurrence.</div></div>
+    <div class="pr"><div class="p"><b>Activité irrégulière</b>Beaucoup de bouche-à-oreille, des périodes creuses, peu de visibilité sur Google.</div><div class="s"><b>Ce que ça devient</b>Un site clair, une fiche Google optimisée et vos avis mis en avant : un flux de demandes plus régulier, de clients qui vous cherchent près de chez eux.</div></div>
+    <div class="pr"><div class="p"><b>Des demandes éparpillées</b>Appels, SMS, messages : certaines se perdent, des devis restent sans réponse.</div><div class="s"><b>Ce que ça devient</b>Un tableau de bord unique : à rappeler, devis envoyé, chantier gagné. Rien ne s'oublie. La relance automatique des devis est possible sur demande.</div></div>
+    <div class="pr"><div class="p"><b>Les soirées perdues</b>Rappels, questions de base, paperasse : du temps que vous ne facturez pas.</div><div class="s"><b>Ce que ça devient</b>La demande arrive déjà avec le besoin et les coordonnées du client. En option, vous saisissez les infos du chantier : le devis, puis la facture, se créent et partent par e-mail en quelques clics.</div></div>
+  </div>
+  <div class="calc">Exemple : à 150 € le dépannage, 3 appels manqués par semaine font environ 1 800 € de chantiers perdus par mois. Récupérer un seul de ces chantiers rembourse déjà l'abonnement.<small>Chiffres illustratifs, à adapter à votre activité.</small></div>
+</div></section>
 
 <section id="offre"><div class="wrap">
   <h2>Ce que vous obtenez</h2>
@@ -115,6 +139,7 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
     <div class="card"><div class="ic">🔔</div><h3>Alertes SMS / WhatsApp</h3><p>Chaque demande arrive tout de suite sur votre téléphone. Vous rappelez avant la concurrence.</p></div>
     <div class="card"><div class="ic">📋</div><h3>Tableau de bord des demandes</h3><p>Toutes vos demandes au même endroit : à rappeler, devis envoyé, chantier gagné.</p></div>
     <div class="card"><div class="ic">📍</div><h3>Visible sur Google</h3><p>Optimisé pour « plombier + votre ville », pour être trouvé par les clients près de chez vous.</p></div>
+    <div class="card"><div class="ic">🧾</div><h3>Devis et factures en quelques clics <span class="badge">Option · sur demande</span></h3><p>Vous saisissez les infos du chantier, le devis puis la facture se créent et partent par e-mail à votre client.</p></div>
     <div class="card"><div class="ic">🤖</div><h3>Assistant IA pour vos appels manqués <span class="badge">Premium · sur demande</span></h3><p>Il répond quand vous êtes sous un évier, prend le besoin du client et propose un créneau.</p></div>
   </div>
   <a class="peek" href="#maquette">👇 Plus bas, un aperçu concret de ce que cela peut donner : votre site, les alertes sur votre téléphone et le tableau de bord. C'est bien plus qu'un simple site.</a>
@@ -131,21 +156,28 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
 </div></section>
 
 <section><div class="wrap">
-  <h2>Le tarif, simplement</h2>
-  <p class="lead">Pas de frais d'installation, pas d'engagement. Vous arrêtez quand vous voulez.</p>
+  <h2>Choisissez votre niveau</h2>
+  <p class="lead">Vous commencez simple, et vous ajoutez le reste quand vous en avez besoin. Pas de frais d'installation, pas d'engagement.</p>
   <div class="price">
     <div class="plan"><span class="ribbon">1er mois offert</span>
-      <h3 style="margin:6px 0 0">Essentiel</h3>
+      <h3 style="margin:6px 0 0">1. Essentiel</h3>
       <div class="amount"><s>59 €</s>39 €<small> /mois</small></div>
       <div class="fine">Tarif de lancement pour les premiers plombiers.</div>
-      <ul><li>Site complet, hébergement et nom de domaine inclus</li><li>Demandes de devis en ligne</li><li>Alertes SMS / WhatsApp</li><li>Tableau de bord des demandes</li><li>Mises à jour à votre demande</li></ul>
+      <ul><li>Site complet, hébergement et nom de domaine inclus</li><li>Demande de devis en ligne en 30 secondes</li><li>Alerte immédiate SMS / WhatsApp</li><li>Tableau de bord des demandes</li><li>Fiche Google optimisée, avis mis en avant</li></ul>
       <a class="btn b3" href="#contact">Je veux l'essayer gratuitement</a>
     </div>
     <div class="plan sec">
-      <h3 style="margin:6px 0 0">Premium <span class="badge">sur demande</span></h3>
+      <h3 style="margin:6px 0 0">2. Zéro appel perdu <span class="badge">sur demande</span></h3>
       <div class="amount" style="font-size:30px;margin-top:14px">Tarif sur devis</div>
-      <div class="fine">Tout l'Essentiel, plus l'assistant IA pour vos appels.</div>
-      <ul><li>Réponse automatique aux appels manqués</li><li>Prise de rendez-vous et de besoin</li><li>Résumé envoyé sur votre téléphone</li></ul>
+      <div class="fine">Tout l'Essentiel, plus l'assistant vocal IA.</div>
+      <ul><li>Il décroche quand vous êtes en chantier</li><li>Il note le besoin et propose un créneau</li><li>Résumé envoyé sur votre téléphone</li></ul>
+      <a class="btn b2" style="background:#fff;color:var(--c);border-color:var(--c)" href="#contact">En savoir plus</a>
+    </div>
+    <div class="plan sec">
+      <h3 style="margin:6px 0 0">3. Gestion complète <span class="badge">sur demande</span></h3>
+      <div class="amount" style="font-size:30px;margin-top:14px">Tarif sur devis</div>
+      <div class="fine">Tout le niveau 2, plus l'administratif.</div>
+      <ul><li>Devis et factures en quelques clics, envoyés par e-mail</li><li>Factures rangées au même endroit</li><li>Export pour votre comptable</li><li>Suivi de la rentabilité de chaque chantier</li></ul>
       <a class="btn b2" style="background:#fff;color:var(--c);border-color:var(--c)" href="#contact">En savoir plus</a>
     </div>
   </div>
@@ -162,7 +194,7 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
           <div class="top"><div class="lg" id="lg">Votre plombier</div><a class="tel" id="tel" href="#contact">Appeler</a></div>
           <div class="h"><div class="rate" id="rate" hidden></div><h4 id="mh">Plombier à votre service</h4><p>Dépannage, installation, rénovation. Réponse rapide, devis gratuit.</p><span class="mini">Demander un devis</span></div>
           <div class="sv" id="sv"></div>
-          <div class="gr" id="gr"><div class="big" id="big" hidden><b id="gn">4,9</b><span id="gs">★★★★★</span><small id="gc"></small></div><div class="gt"><strong>Ce que disent vos clients sur Google</strong><div class="ch" id="forts"></div><a class="gl" href="#contact">Voir tous les avis sur Google →</a></div></div>
+          <div class="gr" id="gr" hidden><div class="big"><b id="gn">4,9</b><span id="gs">★★★★★</span><small id="gc"></small></div><div class="gt"><strong>Ce que disent vos clients sur Google</strong><div class="ch" id="forts"></div><a class="gl" href="#contact">Voir tous les avis sur Google →</a></div></div>
           <form id="f"><input placeholder="Votre nom" required><input placeholder="Téléphone" inputmode="tel" required><textarea rows="2" placeholder="Votre besoin (fuite, chauffe-eau, salle de bain…)"></textarea><button class="btn b3" type="submit" style="padding:11px">Envoyer ma demande</button><div class="ok" id="ok">Demande reçue : elle arrive tout de suite sur votre téléphone (voir à droite).</div></form>
         </div>
       </div>
@@ -194,6 +226,12 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
   function g(k){return (q.get(k)||'').trim().slice(0,120)}
   function list(k,d){var v=g(k);return v?v.split(',').map(function(s){return s.trim()}).filter(Boolean).slice(0,6):d}
   var n=g('n'),v=g('v'),t=g('t').replace(/[^0-9+ ]/g,''),p=g('p');
+  var GC='valentinmaquette';/* code GoatCounter, ex. 'monsite' */
+  function slug(s){return (s||'inconnu').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)}
+  function hit(path,ev){if(!GC||!window.goatcounter||!window.goatcounter.count)return;try{window.goatcounter.count({path:path,title:n||'inconnu',event:!!ev})}catch(e){}}
+  if(GC){window.goatcounter={no_onload:true};var gs=document.createElement('script');gs.async=true;gs.src='https://gc.zgo.at/count.js';gs.setAttribute('data-goatcounter','https://'+GC+'.goatcounter.com/count');gs.onload=function(){hit('/vue/'+slug(n))};document.head.appendChild(gs);
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var hr=a.getAttribute('href')||'';if(hr.indexOf('tel:')===0)hit('/clic-appel/'+slug(n),true);else if(hr.indexOf('sms:')===0)hit('/clic-sms/'+slug(n),true);else if(a.type==='submit')hit('/demande-devis/'+slug(n),true)});}
+
   var s=list('s',['Dépannage urgent','Fuites et réparations','Chauffe-eau','Salle de bain']);
   var f=list('f',['Intervention rapide','Devis clair avant travaux','Travail soigné']);
   var r=parseFloat(g('r').replace(',','.')),c=parseInt(g('c'),10);
@@ -202,14 +240,14 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
     document.title=n+' – votre site, proposition';
     $('tag').textContent='Proposition préparée pour '+n;
     $('h1').innerHTML='';
-    $('h1').appendChild(document.createTextNode((p?p+', v':'V')+'oici le site que je vous propose, '));
-    var em=document.createElement('em');em.textContent='et comment il vous apporte des clients.';$('h1').appendChild(em);
+    $('h1').appendChild(document.createTextNode((p?p+', u':'U')+'n appel manqué, c\'est un chantier '));
+    var em=document.createElement('em');em.textContent='qui part chez le voisin.';$('h1').appendChild(em);
     $('mt').textContent='Un aperçu pour '+n+' : site, alertes et tableau de bord';
     $('lg').textContent=n;
     $('mh').textContent=n+(v?', plombier à '+v:', plombier');
     $('url').textContent=n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
   }
-  if(r>0&&r<=5){$('big').hidden=false;$('gn').textContent=String(r).replace('.',',');$('gs').textContent='★★★★★'.slice(0,Math.round(r));$('gc').textContent=c>0?c+' avis Google':'avis Google';var e=$('rate');e.hidden=false;e.textContent='★ '+String(r).replace('.',',')+'/5'+(c>0?' · '+c+' avis Google':'')}
+  if(r>0&&r<=5){$('gr').hidden=false;$('gn').textContent=String(r).replace('.',',');$('gs').textContent='★★★★★'.slice(0,Math.round(r));$('gc').textContent=c>0?c+' avis Google':'avis Google';var e=$('rate');e.hidden=false;e.textContent='★ '+String(r).replace('.',',')+'/5'+(c>0?' · '+c+' avis Google':'')}
   s.forEach(function(x){var d=document.createElement('div');d.textContent=x.charAt(0).toUpperCase()+x.slice(1);$('sv').appendChild(d)});
   f.forEach(function(x){var d=document.createElement('span');d.textContent=x;$('forts').appendChild(d)});
   if(t){var a=$('tel');a.href='tel:'+t.replace(/ /g,'');a.textContent=t}
