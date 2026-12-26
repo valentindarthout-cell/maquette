@@ -7,7 +7,7 @@ var host=document.querySelector('#maquette .stage');
 if(!host)return;
 var css=document.createElement('style');
 css.textContent='\
-.dm-h{display:flex;align-items:center;gap:10px;margin:34px 0 12px}.dm-h b{width:30px;height:30px;border-radius:50%;background:#0b5cab;color:#fff;display:grid;place-items:center;font-size:14px;flex:none}.dm-h h3{margin:0;font-size:20px}.dm-h span{font-size:13px;color:#5b6675}\
+.dm-h{display:flex;align-items:center;gap:10px;margin:34px 0 12px}.dm-h b{width:30px;height:30px;border-radius:50%;background:#12304F;color:#fff;display:grid;place-items:center;font-size:14px;flex:none}.dm-h h3{margin:0;font-size:20px}.dm-h span{font-size:13px;color:#5b6675}\
 .dm-hint{background:#fff7e0;border:1px solid #f0e2b0;color:#6a5200;border-radius:12px;padding:10px 14px;font-size:14px;margin:0 0 16px}\
 .dm-form select,.dm-form input[type=text],.dm-form input[type=tel]{padding:10px;border:1px solid #cfd9e6;border-radius:9px;font:inherit;font-size:14px;width:100%;background:#fff}\
 .dm-form label.u{display:flex;gap:8px;align-items:center;font-size:14px}\
@@ -19,14 +19,14 @@ css.textContent='\
 .dm-n .t{font-weight:700;display:flex;justify-content:space-between;gap:8px}.dm-n .t em{font-style:normal;color:#8a95a3;font-weight:400;font-size:11px}\
 .dm-n.wa{border-left:4px solid #25d366}.dm-n .u{display:inline-block;background:#fde8e8;color:#b42318;border-radius:10px;padding:1px 7px;font-size:11px;font-weight:700;margin-left:4px}\
 .dm-n .b{display:flex;gap:6px;margin-top:8px}.dm-n .b button{flex:1}\
-.dm-btn{border:0;border-radius:9px;padding:8px 10px;font-weight:700;font-size:13px;cursor:pointer;background:#0b5cab;color:#fff;font-family:inherit}.dm-btn.g{background:#25d366}.dm-btn.o{background:#ff7a1a}.dm-btn.l{background:#eaf2fc;color:#0a3d75}.dm-btn:disabled{opacity:.5;cursor:default}\
+.dm-btn{border:0;border-radius:9px;padding:8px 10px;font-weight:700;font-size:13px;cursor:pointer;background:#12304F;color:#fff;font-family:inherit}.dm-btn.g{background:#25d366}.dm-btn.o{background:#FFC61A;color:#0B1F36}.dm-btn.l{background:#e8edf2;color:#0B1F36}.dm-btn:disabled{opacity:.5;cursor:default}\
 .dm-card{background:#fff;border:1px solid #dfe6ef;border-radius:18px;padding:18px;box-shadow:0 8px 24px #12203a10}\
 .dm-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}.dm-stats div{background:#f4f7fb;border-radius:12px;padding:10px;text-align:center}.dm-stats b{display:block;font-size:22px}.dm-stats span{font-size:12px;color:#5b6675}\
 .dm-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid #eef2f7;font-size:14px}.dm-row:last-child{border:0}.dm-row small{display:block;color:#5b6675}\
 .dm-row.new{background:#f0f8ff;border-radius:10px;animation:dmin .4s ease}\
-.dm-st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}.dm-st.a{background:#fff1e3;color:#b85300}.dm-st.b{background:#e5effa;color:#0b5cab}.dm-st.c{background:#e8f7ef;color:#14935c}\
+.dm-st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}.dm-st.a{background:#fff1e3;color:#b85300}.dm-st.b{background:#e5effa;color:#12304F}.dm-st.c{background:#e8f7ef;color:#14935c}\
 .dm-chat{background:#f4f7fb;border-radius:14px;padding:12px;min-height:150px;max-height:340px;overflow:auto;display:grid;gap:8px;align-content:start}\
-.dm-m{max-width:86%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.4;animation:dmin .3s ease}.dm-m.ai{background:#fff;border:1px solid #dfe6ef;justify-self:start}.dm-m.cl{background:#0b5cab;color:#fff;justify-self:end}.dm-m small{display:block;font-size:11px;opacity:.7;margin-bottom:2px}\
+.dm-m{max-width:86%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.4;animation:dmin .3s ease}.dm-m.ai{background:#fff;border:1px solid #dfe6ef;justify-self:start}.dm-m.cl{background:#12304F;color:#fff;justify-self:end}.dm-m small{display:block;font-size:11px;opacity:.7;margin-bottom:2px}\
 .dm-two{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:start}@media(max-width:860px){.dm-two{grid-template-columns:1fr}}\
 .dm-ag{background:#e8f7ef;border:1px solid #bfe6d1;border-radius:14px;padding:12px;font-size:14px;animation:dmin .4s ease}\
 .dm-prem{display:inline-block;background:#fff1e3;color:#b85300;font-size:11px;font-weight:700;border-radius:999px;padding:2px 9px;margin-left:6px}\

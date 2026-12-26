@@ -4,188 +4,202 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0B1F36">
 <title>Votre site de plombier – proposition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,700..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--c:#0b5cab;--c2:#0a3d75;--soft:#eaf2fc;--ink:#12203a;--mut:#5b6b82;--ok:#14935c;--warm:#ff7a1a}
+:root{
+  --ink:#0B1F36;      /* bleu nuit */
+  --bt:#12304F;       /* bleu de travail */
+  --jaune:#FFC61A;    /* jaune chantier */
+  --papier:#F3F5F7;
+  --ardoise:#4B5B6E;
+  --trait:#D3DBE4;
+  --vert:#1F8A5B;
+  --disp:'Archivo','Arial Narrow',Impact,sans-serif;
+  --txt:'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.hero{background:radial-gradient(1200px 500px at 80% -10%,#2d86e0 0,transparent 60%),linear-gradient(135deg,#0b5cab,#082f5c);color:#fff;padding:54px 0 64px}
-.tag{display:inline-block;background:#ffffff22;border:1px solid #ffffff44;border-radius:999px;padding:6px 14px;font-size:13px;margin-bottom:18px}
-.hero h1{margin:0 0 14px;font-size:clamp(28px,5.4vw,48px);line-height:1.1;letter-spacing:-.02em;max-width:760px}
-.hero h1 em{font-style:normal;color:#ffd08a}
-.hero p{margin:0 0 26px;font-size:clamp(16px,2.4vw,19px);opacity:.93;max-width:640px}
-.btns{display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-block;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;font-family:inherit}
-.b1{background:var(--warm);color:#fff;box-shadow:0 8px 22px #ff7a1a55}
-.b2{background:#ffffff1c;color:#fff;border:1.5px solid #ffffff66}
-.b3{background:var(--c);color:#fff}
-.free{margin-top:18px;font-size:14px;opacity:.9}
-section{padding:54px 0}
-.alt{background:#f5f8fc}
-h2{margin:0 0 8px;font-size:clamp(23px,3.6vw,32px);letter-spacing:-.01em}
-.lead{margin:0 0 28px;color:var(--mut);max-width:620px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #e3eaf3;border-radius:18px;padding:22px;box-shadow:0 6px 20px #12203a0d}
-.card .ic{width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--mut);font-size:15px}
-.badge{display:inline-block;font-size:11px;font-weight:700;background:#fff1e3;color:#b85300;border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
-.peek{display:block;margin-top:22px;background:var(--soft);color:var(--c2);border-radius:14px;padding:14px 18px;font-weight:600;text-decoration:none}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}
-.step{position:relative;padding:20px 20px 20px 66px;background:#fff;border-radius:16px;border:1px solid #e3eaf3}
-.step:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;display:grid;place-items:center}
-.step b{display:block}.step span{color:var(--mut);font-size:15px}
-.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;align-items:stretch}
-.plan{background:#fff;border:2px solid var(--c);border-radius:22px;padding:28px;position:relative;box-shadow:0 14px 34px #0b5cab22}
-.plan.sec{border:1px solid #d8e2ee;box-shadow:none}
-.ribbon{position:absolute;top:-13px;left:24px;background:var(--ok);color:#fff;font-weight:700;font-size:12px;border-radius:999px;padding:5px 12px}
-.amount{font-size:46px;font-weight:800;letter-spacing:-.03em;margin:6px 0}
-.amount small{font-size:16px;color:var(--mut);font-weight:600}
-.amount s{font-size:20px;color:#8a97ab;margin-right:6px}
-.plan ul{list-style:none;margin:14px 0 18px;padding:0}
-.plan li{padding:5px 0 5px 26px;position:relative;font-size:15px}
-.plan li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
-.fine{font-size:13px;color:var(--mut)}
+body{margin:0;font-family:var(--txt);font-size:18px;line-height:1.6;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--jaune);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--disp);font-stretch:76%;font-weight:850;letter-spacing:-.005em;line-height:1.02;margin:0}
+h2{font-size:clamp(34px,5.4vw,56px)}
+h3{font-size:24px;line-height:1.1}
+.lead{font-size:19px;color:var(--ardoise);max-width:58ch;margin:14px 0 0}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:6px;padding:15px 24px;font:700 18px/1.2 var(--txt);text-decoration:none;cursor:pointer;min-height:54px}
+.b1{background:var(--jaune);color:var(--ink);border-color:var(--jaune)}
+.b1:hover{background:#ffd24d;border-color:#ffd24d}
+.b2{background:transparent;color:#fff;border-color:#ffffff80}
+.b2:hover{border-color:#fff}
+.b3{background:var(--bt);color:#fff;border-color:var(--bt)}
+.b4{background:#fff;color:var(--ink);border-color:var(--ink)}
+
+/* barre du haut */
+.bar{background:var(--ink);color:#fff;font-size:15px}
+.bar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:11px;padding-bottom:11px;align-items:center}
+.bar b{font-weight:700}
+.bar a{text-decoration:none;font-weight:700;color:var(--jaune);white-space:nowrap}
+
+/* hero */
+.hero{background:var(--bt);color:#fff;padding:56px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center}
+.for{display:inline-block;margin:0 0 18px;padding:5px 12px;border-left:4px solid var(--jaune);background:#ffffff14;font-size:16px}
+.hero h1{font-size:clamp(46px,8.2vw,92px);max-width:11.5em}
+.hero .sub{font-size:clamp(18px,2.3vw,21px);margin:22px 0 28px;max-width:34em;color:#dbe6f1}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero .small{margin:18px 0 0;font-size:16px;color:#bcd0e4}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding:40px 0 48px}}
+
+/* téléphone du hero */
+.ph{width:min(300px,100%);margin:0 auto;background:#050f1c;border-radius:34px;padding:11px;box-shadow:0 30px 60px #00000055}
+.ph .sc{background:linear-gradient(180deg,#1b4a78,#0d2b49);border-radius:25px;padding:22px 14px 18px;min-height:430px;color:#fff;display:flex;flex-direction:column;gap:10px}
+.ph .hr{text-align:center;margin-bottom:12px}
+.ph .hr b{display:block;font:300 56px/1 var(--txt)}
+.ph .hr span{font-size:14px;color:#b9cde2}
+.nt{background:#fffffff2;color:var(--ink);border-radius:14px;padding:11px 13px;font-size:14px;line-height:1.4;box-shadow:0 8px 20px #0000003a}
+.nt b{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.nt b i{font-style:normal;font-weight:400;color:var(--ardoise);font-size:12px}
+.nt.m b:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#d92d20;margin:5px 7px 0 0;flex:none}
+.nt.m b{justify-content:flex-start}.nt.m b i{margin-left:auto}
+.nt.q{border-left:6px solid var(--jaune)}
+.nt.q em{font-style:normal;display:inline-block;background:var(--jaune);border-radius:4px;padding:0 6px;font-weight:700;font-size:12px;margin-left:4px}
+.nt .go{display:inline-block;margin-top:8px;background:var(--bt);color:#fff;border-radius:6px;padding:6px 12px;font-weight:700;font-size:13px}
+.nt.m,.nt.q{animation:pop .5s both}
+.nt.m{animation-delay:.5s}
+.nt.q{animation-delay:2.4s}
+.cap2{text-align:center;font-size:14px;color:#bcd0e4;margin-top:14px}
+@keyframes pop{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.nt.m,.nt.q{animation:none}}
+
+/* sections */
+section{padding:72px 0}
+.alt{background:var(--papier)}
+
+/* avant / après */
+.cmp{margin-top:34px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--trait)}
+.row>div{padding:20px 22px 20px 0}
+.row>div+div{padding-left:22px;border-left:1px solid var(--trait)}
+.row small{display:block;font-size:15px;color:var(--ardoise);margin-bottom:4px}
+.row .av{color:#7c2a22}
+.row .ap{font-weight:700}
+@media(max-width:700px){.row{grid-template-columns:1fr}.row>div,.row>div+div{padding:14px 0;border-left:0}.row>div+div{border-top:1px dashed var(--trait)}}
+.calc{margin-top:26px;background:var(--ink);color:#fff;padding:20px 24px;border-radius:6px;font-size:19px}
+.calc small{display:block;margin-top:6px;color:#9fb6cd;font-size:14px}
+
 /* maquette */
-.stage{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;align-items:start}
+.browser{background:#fff;border-radius:8px;border:1px solid var(--trait);overflow:hidden;box-shadow:0 16px 40px #0b1f3622}
+.chrome{background:#e8edf2;padding:10px 14px;display:flex;gap:7px;align-items:center}
+.chrome i{width:10px;height:10px;border-radius:50%;background:#bcc7d4}
+.chrome .url{margin-left:10px;background:#fff;border-radius:6px;padding:4px 12px;font-size:13px;color:var(--ardoise);flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.stage{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:start;margin-top:30px}
 @media(max-width:860px){.stage{grid-template-columns:1fr}}
-.browser{background:#fff;border-radius:16px;border:1px solid #d5deea;overflow:hidden;box-shadow:0 18px 44px #12203a22}
-.chrome{background:#eef2f7;padding:10px 14px;display:flex;gap:7px;align-items:center}
-.chrome i{width:10px;height:10px;border-radius:50%;background:#c6d0de}
-.chrome .url{margin-left:10px;background:#fff;border-radius:8px;padding:4px 12px;font-size:12px;color:var(--mut);flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.site .top{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #edf1f6}
-.site .lg{font-weight:800;color:var(--c)}
-.site .tel{background:var(--c);color:#fff;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;text-decoration:none}
-.site .h{background:linear-gradient(135deg,#0b5cab,#0a3d75);color:#fff;padding:30px 20px}
-.site .h h4{margin:0 0 6px;font-size:23px;line-height:1.2}
-.site .h p{margin:0 0 14px;font-size:14px;opacity:.9}
-.site .rate{display:inline-block;background:#ffffff22;border-radius:999px;padding:5px 11px;font-size:13px;margin-bottom:12px}
-.site .mini{display:inline-block;background:#fff;color:var(--c);font-weight:700;padding:9px 15px;border-radius:9px;font-size:14px}
-.site .sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:9px;padding:16px 18px}
-.site .sv div{background:var(--soft);border-radius:10px;padding:12px;font-weight:600;font-size:14px}
+.site{font-size:16px}
+.site .top{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #e6ebf1}
+.site .lg{font:850 21px/1 var(--disp);font-stretch:76%;color:var(--bt)}
+.site .tel{background:var(--bt);color:#fff;border-radius:6px;padding:7px 13px;font-size:14px;font-weight:700;text-decoration:none}
+.site .h{background:var(--bt);color:#fff;padding:30px 20px}
+.site .h h4{margin:0 0 6px;font:850 30px/1.05 var(--disp);font-stretch:76%}
+.site .h p{margin:0 0 14px;font-size:15px;opacity:.9}
+.site .rate{display:inline-block;background:#ffffff22;border-radius:4px;padding:4px 10px;font-size:14px;margin-bottom:12px}
+.site .mini{display:inline-block;background:var(--jaune);color:var(--ink);font-weight:700;padding:9px 15px;border-radius:5px;font-size:15px}
+.site .sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;padding:16px 18px}
+.site .sv div{background:var(--papier);border-radius:5px;padding:11px 12px;font-weight:700;font-size:15px}
 .site .ch{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 16px}
-.site .ch span{background:#e8f7ef;color:var(--ok);font-size:13px;font-weight:600;border-radius:999px;padding:6px 11px}
+.site .ch span{background:#e6f4ec;color:#146b45;font-size:14px;font-weight:700;border-radius:4px;padding:5px 10px}
 .site .ch span:before{content:"✔ "}
-.site .gr{margin:0 18px 16px;border:1px solid #e3eaf3;border-radius:14px;padding:14px;display:flex;gap:14px;align-items:center;background:#fffdf6}
-.site .gr .big{text-align:center;min-width:84px}.site .gr .big b{font-size:34px;line-height:1;display:block}.site .gr .big span{color:#f5a623;letter-spacing:1px;font-size:14px}.site .gr .big small{display:block;color:var(--mut);font-size:11px}
-.site .gt{flex:1}.site .gt strong{font-size:13px}.site .gt .ch{padding:8px 0 4px}
-.site .gl{font-size:12px;color:var(--c);font-weight:700;text-decoration:none}
+.site .gr{margin:0 18px 16px;border:1px solid var(--trait);border-radius:8px;padding:14px;display:flex;gap:14px;align-items:center}
+.site .gr .big{text-align:center;min-width:84px}.site .gr .big b{font:850 38px/1 var(--disp);font-stretch:76%;display:block}.site .gr .big span{color:#e8a200;letter-spacing:1px;font-size:14px}.site .gr .big small{display:block;color:var(--ardoise);font-size:12px}
+.site .gt{flex:1}.site .gt strong{font-size:14px}.site .gt .ch{padding:8px 0 4px}
+.site .gl{font-size:13px;color:var(--bt);font-weight:700;text-decoration:none}
 @media(max-width:520px){.site .gr{flex-direction:column;align-items:flex-start}}
 .site form{padding:4px 18px 20px;display:grid;gap:8px}
-.site input,.site textarea{padding:10px;border:1px solid #cfd9e6;border-radius:9px;font:inherit;font-size:14px}
-.site .ok{display:none;background:#e8f7ef;color:var(--ok);padding:10px;border-radius:9px;font-size:13px;font-weight:600}
-.side{display:grid;gap:16px}
-.phone{background:#0e1a2f;border-radius:28px;padding:12px;box-shadow:0 18px 44px #12203a33;max-width:300px;margin:0 auto;width:100%}
-.screen{background:#f4f7fb;border-radius:18px;padding:14px;min-height:260px}
-.notif{background:#fff;border-radius:14px;padding:11px 12px;box-shadow:0 6px 16px #12203a1a;font-size:13px;margin-bottom:10px;border-left:4px solid var(--ok)}
-.notif b{display:block;font-size:13px}.notif span{color:var(--mut)}
-.notif.n2{border-left-color:var(--warm)}
-.dash{background:#fff;border-radius:14px;padding:10px;font-size:12px}
-.dash .r{display:flex;justify-content:space-between;gap:8px;padding:7px 4px;border-bottom:1px solid #eef2f7}
-.dash .r:last-child{border:0}
-.st{font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap}
-.st.a{background:#e8f7ef;color:var(--ok)}.st.b{background:#fff1e3;color:#b85300}.st.c{background:#e5effa;color:var(--c)}
-.cap{text-align:center;font-size:13px;color:var(--mut);margin-top:8px}
-.cta{background:linear-gradient(135deg,#0b5cab,#082f5c);color:#fff;text-align:center;padding:60px 0}
-.cta h2{color:#fff}.cta p{opacity:.92;margin:0 auto 24px;max-width:560px}
-.cta .btns{justify-content:center}
-footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;backdrop-filter:blur(8px);border-top:1px solid #e1e8f0;padding:10px;display:flex;gap:8px;justify-content:center;z-index:9}
-.sticky a{flex:1;max-width:220px;text-align:center;padding:12px}
-@media(min-width:760px){.sticky{display:none}footer{padding-bottom:30px}}
+.site input,.site textarea{padding:10px;border:1px solid #c5d0dc;border-radius:6px;font:inherit;font-size:15px}
+.site .ok{display:none;background:#e6f4ec;color:#146b45;padding:10px;border-radius:6px;font-size:14px;font-weight:700}
+.cap{text-align:center;font-size:14px;color:var(--ardoise);margin-top:8px}
 
-.pain{display:grid;gap:12px;margin-top:18px}
-.pr{display:grid;grid-template-columns:1fr;gap:0;border:1px solid #e3e8ef;border-radius:14px;overflow:hidden;background:#fff}
-.pr .p,.pr .s{padding:14px 16px;font-size:15px;line-height:1.45}
-.pr .p{background:#fff5f4;color:#8a2a1f}
-.pr .s{background:#f0f8f3;color:#14532d}
-.pr b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px;opacity:.75}
-.calc{margin-top:18px;padding:16px 18px;border-radius:14px;background:#0b5cab;color:#fff;font-size:16px;line-height:1.5}
-.calc small{display:block;margin-top:6px;opacity:.8;font-size:12px}
-@media(min-width:700px){.pr{grid-template-columns:1fr 1fr}}
+/* devis */
+.devis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start;margin-top:34px}
+@media(max-width:860px){.devis{grid-template-columns:1fr}}
+.paper{background:#fff;border:1px solid var(--ink);border-radius:4px;box-shadow:8px 8px 0 var(--ink)}
+.paper .hd{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:2px solid var(--ink);flex-wrap:wrap}
+.paper .hd b{font:850 26px/1 var(--disp);font-stretch:76%}
+.paper .hd span{color:var(--ardoise);font-size:15px;align-self:flex-end}
+.paper table{width:100%;border-collapse:collapse;font-size:17px}
+.paper td{padding:11px 20px;border-bottom:1px solid var(--trait);vertical-align:top}
+.paper td+td{text-align:right;white-space:nowrap;color:var(--vert);font-weight:700}
+.paper .tot td{border-bottom:0;background:var(--papier);font-weight:700;color:var(--ink)}
+.paper .tot td+td{color:var(--ink)}
+.paper .tot.big td{font:850 30px/1.1 var(--disp);font-stretch:76%;padding:14px 20px;background:var(--jaune)}
+.paper .fine{padding:12px 20px 16px;font-size:15px;color:var(--ardoise)}
+.why p{margin:0 0 14px;font-size:18px}
+.why p:first-child{font-size:21px;font-weight:700}
+.why .sig{color:var(--ardoise);font-size:16px}
+
+/* options */
+.opts{margin-top:30px;border-top:2px solid var(--ink)}
+.opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--trait)}
+.opt h3{margin:0 0 4px}
+.opt p{margin:0;color:var(--ardoise);font-size:17px;max-width:56ch}
+.opt .soon{display:inline-block;margin-left:8px;font:700 13px/1 var(--txt);background:var(--papier);border:1px solid var(--trait);border-radius:4px;padding:4px 8px;vertical-align:middle;color:var(--ardoise)}
+.opt button{min-width:190px}
+.opt button[aria-pressed=true]{background:var(--vert);border-color:var(--vert);color:#fff}
+@media(max-width:700px){.opt{grid-template-columns:1fr}.opt button{width:100%}}
+
+/* fin */
+.cta{background:var(--ink);color:#fff;padding:76px 0}
+.cta h2{max-width:12em}
+.cta p{color:#c4d4e5;max-width:36em;margin:18px 0 28px;font-size:20px}
+.cta .btns{display:flex;gap:12px;flex-wrap:wrap}
+footer{padding:26px 0 96px;color:var(--ardoise);font-size:14px;background:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fffffff5;border-top:1px solid var(--trait);padding:10px;display:flex;gap:8px;z-index:20}
+.sticky a{flex:1;padding:12px}
+@media(min-width:800px){.sticky{display:none}footer{padding-bottom:30px}}
 </style>
 </head>
 <body>
 
+<div class="bar"><div class="wrap"><span><b>Valentin</b>, de Limoges : je crée des outils pour les plombiers</span><a href="tel:+33645309953">06 45 30 99 53</a></div></div>
+
 <div class="hero"><div class="wrap">
-  <span class="tag" id="tag">Une proposition préparée pour vous</span>
-  <h1 id="h1">Un appel manqué, c'est un chantier <em>qui part chez le voisin.</em></h1>
-  <p id="sub">Quand vous êtes sous un évier, vous ne pouvez pas décrocher. Je crée votre site de plombier : chaque demande arrive tout de suite sur votre téléphone, rien ne se perd, et vous rappelez avant la concurrence.</p>
-  <div class="btns"><a class="btn b1" href="#maquette">Voir mon site →</a><a class="btn b2" href="#offre">Comprendre l'offre</a></div>
-  <div class="free">1er mois offert · sans engagement · résiliable à tout moment</div>
+  <div>
+    <span class="for" id="tag">Préparé pour vous</span>
+    <h1 id="h1">Vous êtes sous l'évier. Le chantier arrive quand même.</h1>
+    <p class="sub" id="sub">Chaque demande de devis tombe sur votre téléphone. Les devis et les factures se font en quelques clics. Vous gardez vos soirées pour vous.</p>
+    <div class="btns"><a class="btn b1" id="ctaOui" href="sms:+33645309953">Je le veux, 1er mois offert</a><a class="btn b2" href="#maquette">Voir mon site d'abord</a></div>
+    <p class="small">Ensuite 4,99 € par mois · sans engagement · rien à installer</p>
+  </div>
+  <div>
+    <div class="ph" role="img" aria-label="Un appel manqué, puis une demande de devis qui arrive sur le téléphone du plombier"><div class="sc">
+      <div class="hr"><b>14:32</b><span>Mardi</span></div>
+      <div class="nt m"><b>Appel manqué <i>14:31</i></b>Numéro inconnu. Vous étiez en intervention.</div>
+      <div class="nt q"><b>Nouvelle demande de devis <i>14:32</i></b><span id="phLead">Mme Dupuy · Fuite sous évier</span><br><span id="phTel">06 12 34 56 78</span><em>URGENT</em><br><span class="go">Rappeler</span></div>
+    </div></div>
+    <div class="cap2">Le client que vous n'avez pas pu prendre est quand même là.</div>
+  </div>
 </div></div>
 
-<section id="probleme"><div class="wrap">
-  <h2>Je connais votre quotidien</h2>
-  <p class="lead">Technicien, commercial, secrétaire, comptable : vous faites tout, seul ou presque. Voici ce que j'enlève de vos épaules.</p>
-  <div class="pain">
-    <div class="pr"><div class="p"><b>Vous êtes en intervention</b>Le téléphone sonne, vous ne pouvez pas décrocher. Le client appelle le suivant, et vous ne le saurez jamais.</div><div class="s"><b>Ce que ça devient</b>Le client laisse sa demande en 30 secondes sur votre site, et vous recevez aussitôt une alerte SMS / WhatsApp. Avec l'assistant IA (sur demande), il décroche à votre place et note le besoin.</div></div>
-    <div class="pr"><div class="p"><b>Le client appelle plusieurs plombiers</b>Celui qui répond le premier décroche souvent le chantier.</div><div class="s"><b>Ce que ça devient</b>Vous êtes prévenu tout de suite, avec le besoin et le numéro : vous rappelez avant la concurrence.</div></div>
-    <div class="pr"><div class="p"><b>Activité irrégulière</b>Beaucoup de bouche-à-oreille, des périodes creuses, peu de visibilité sur Google.</div><div class="s"><b>Ce que ça devient</b>Un site clair, une fiche Google optimisée et vos avis mis en avant : un flux de demandes plus régulier, de clients qui vous cherchent près de chez eux.</div></div>
-    <div class="pr"><div class="p"><b>Des demandes éparpillées</b>Appels, SMS, messages : certaines se perdent, des devis restent sans réponse.</div><div class="s"><b>Ce que ça devient</b>Un tableau de bord unique : à rappeler, devis envoyé, chantier gagné. Rien ne s'oublie. La relance automatique des devis est possible sur demande.</div></div>
-    <div class="pr"><div class="p"><b>Les soirées perdues</b>Rappels, questions de base, paperasse : du temps que vous ne facturez pas.</div><div class="s"><b>Ce que ça devient</b>La demande arrive déjà avec le besoin et les coordonnées du client. En option, vous saisissez les infos du chantier : le devis, puis la facture, se créent et partent par e-mail en quelques clics.</div></div>
-  </div>
-  <div class="calc">Exemple : à 150 € le dépannage, 3 appels manqués par semaine font environ 1 800 € de chantiers perdus par mois. Récupérer un seul de ces chantiers rembourse déjà l'abonnement.<small>Chiffres illustratifs, à adapter à votre activité.</small></div>
-</div></section>
-
-<section id="offre"><div class="wrap">
-  <h2>Ce que vous obtenez</h2>
-  <p class="lead">Un service clé en main : vous n'avez rien à installer ni à gérer.</p>
-  <div class="grid">
-    <div class="card"><div class="ic">🌐</div><h3>Un site qui donne confiance</h3><p>Moderne, rapide sur téléphone, avec vos services, votre zone d'intervention et votre note Google mise en avant.</p></div>
-    <div class="card"><div class="ic">📝</div><h3>Demande de devis en 30 secondes</h3><p>Vos clients décrivent leur besoin et laissent leur numéro, même un dimanche soir.</p></div>
-    <div class="card"><div class="ic">🔔</div><h3>Alertes SMS / WhatsApp</h3><p>Chaque demande arrive tout de suite sur votre téléphone. Vous rappelez avant la concurrence.</p></div>
-    <div class="card"><div class="ic">📋</div><h3>Tableau de bord des demandes</h3><p>Toutes vos demandes au même endroit : à rappeler, devis envoyé, chantier gagné.</p></div>
-    <div class="card"><div class="ic">📍</div><h3>Visible sur Google</h3><p>Optimisé pour « plombier + votre ville », pour être trouvé par les clients près de chez vous.</p></div>
-    <div class="card"><div class="ic">🧾</div><h3>Devis et factures en quelques clics <span class="badge">Option · sur demande</span></h3><p>Vous saisissez les infos du chantier, le devis puis la facture se créent et partent par e-mail à votre client.</p></div>
-    <div class="card"><div class="ic">🤖</div><h3>Assistant IA pour vos appels manqués <span class="badge">Premium · sur demande</span></h3><p>Il répond quand vous êtes sous un évier, prend le besoin du client et propose un créneau.</p></div>
-  </div>
-  <a class="peek" href="#maquette">👇 Plus bas, un aperçu concret de ce que cela peut donner : votre site, les alertes sur votre téléphone et le tableau de bord. C'est bien plus qu'un simple site.</a>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <h2>Comment ça marche</h2>
-  <p class="lead">Trois étapes, aucune démarche technique de votre côté.</p>
-  <div class="steps">
-    <div class="step"><b>Vous dites oui</b><span>Un appel ou un SMS suffit. Vous me donnez vos services et vos photos si vous en avez.</span></div>
-    <div class="step"><b>Je mets votre site en ligne</b><span>En quelques jours, avec votre nom, votre ville et votre note Google.</span></div>
-    <div class="step"><b>Vous recevez les demandes</b><span>Une alerte sur votre téléphone, vous rappelez, vous gagnez le chantier.</span></div>
-  </div>
-</div></section>
-
 <section><div class="wrap">
-  <h2>Choisissez votre niveau</h2>
-  <p class="lead">Vous commencez simple, et vous ajoutez le reste quand vous en avez besoin. Pas de frais d'installation, pas d'engagement.</p>
-  <div class="price">
-    <div class="plan"><span class="ribbon">1er mois offert</span>
-      <h3 style="margin:6px 0 0">1. Essentiel</h3>
-      <div class="amount"><s>59 €</s>39 €<small> /mois</small></div>
-      <div class="fine">Tarif de lancement pour les premiers plombiers.</div>
-      <ul><li>Site complet, hébergement et nom de domaine inclus</li><li>Demande de devis en ligne en 30 secondes</li><li>Alerte immédiate SMS / WhatsApp</li><li>Tableau de bord des demandes</li><li>Fiche Google optimisée, avis mis en avant</li></ul>
-      <a class="btn b3" href="#contact">Je veux l'essayer gratuitement</a>
-    </div>
-    <div class="plan sec">
-      <h3 style="margin:6px 0 0">2. Zéro appel perdu <span class="badge">sur demande</span></h3>
-      <div class="amount" style="font-size:30px;margin-top:14px">Tarif sur devis</div>
-      <div class="fine">Tout l'Essentiel, plus l'assistant vocal IA.</div>
-      <ul><li>Il décroche quand vous êtes en chantier</li><li>Il note le besoin et propose un créneau</li><li>Résumé envoyé sur votre téléphone</li></ul>
-      <a class="btn b2" style="background:#fff;color:var(--c);border-color:var(--c)" href="#contact">En savoir plus</a>
-    </div>
-    <div class="plan sec">
-      <h3 style="margin:6px 0 0">3. Gestion complète <span class="badge">sur demande</span></h3>
-      <div class="amount" style="font-size:30px;margin-top:14px">Tarif sur devis</div>
-      <div class="fine">Tout le niveau 2, plus l'administratif.</div>
-      <ul><li>Devis et factures en quelques clics, envoyés par e-mail</li><li>Factures rangées au même endroit</li><li>Export pour votre comptable</li><li>Suivi de la rentabilité de chaque chantier</li></ul>
-      <a class="btn b2" style="background:#fff;color:var(--c);border-color:var(--c)" href="#contact">En savoir plus</a>
-    </div>
+  <h2>Ce qui change dans votre semaine</h2>
+  <p class="lead">Vous faites tout vous-même : le métier, les devis, les factures, le téléphone. Voici ce que j'enlève.</p>
+  <div class="cmp">
+    <div class="row"><div class="av"><small>Aujourd'hui</small>Le téléphone sonne sous un évier, vous ne décrochez pas, le client appelle le suivant.</div><div class="ap"><small>Avec votre site</small>Le client laisse sa demande en 30 secondes. Vous recevez une alerte et vous rappelez avant les autres.</div></div>
+    <div class="row"><div class="av"><small>Aujourd'hui</small>Le soir, une heure de paperasse : devis, factures, classement.</div><div class="ap"><small>Avec votre site</small>Vous saisissez le chantier une fois. Le devis devient facture en deux clics, rangé au même endroit.</div></div>
+    <div class="row"><div class="av"><small>Aujourd'hui</small>Quand on vous recommande, le client vous cherche sur Google et ne trouve presque rien.</div><div class="ap"><small>Avec votre site</small>Une page claire, votre zone, vos services et vos avis. Le client est rassuré avant même de vous appeler.</div></div>
   </div>
+  <div class="calc">À 150 € le dépannage, trois appels manqués par semaine représentent environ 1 800 € de chantiers perdus par mois. Récupérer un seul de ces chantiers rembourse l'abonnement pour des années.<small>Chiffres illustratifs, à adapter à votre activité.</small></div>
 </div></section>
 
 <section class="alt" id="maquette"><div class="wrap">
-  <h2 id="mt">Un aperçu de ce que cela peut donner</h2>
-  <p class="lead">Votre site à gauche, ce que vous recevez sur votre téléphone à droite. Exemple bâti à partir d'informations publiques (votre fiche Google) : cliquez, testez la demande de devis.</p>
+  <h2 id="mt">Voici votre site</h2>
+  <p class="lead">Votre site à gauche, ce que vous recevez sur votre téléphone à droite. Construit à partir d'informations publiques (votre fiche Google). Cliquez, testez la demande de devis.</p>
   <div class="stage">
     <div>
       <div class="browser">
@@ -194,31 +208,63 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
           <div class="top"><div class="lg" id="lg">Votre plombier</div><a class="tel" id="tel" href="#contact">Appeler</a></div>
           <div class="h"><div class="rate" id="rate" hidden></div><h4 id="mh">Plombier à votre service</h4><p>Dépannage, installation, rénovation. Réponse rapide, devis gratuit.</p><span class="mini">Demander un devis</span></div>
           <div class="sv" id="sv"></div>
-          <div class="gr" id="gr" hidden><div class="big"><b id="gn">4,9</b><span id="gs">★★★★★</span><small id="gc"></small></div><div class="gt"><strong>Ce que disent vos clients sur Google</strong><div class="ch" id="forts"></div><a class="gl" href="#contact">Voir tous les avis sur Google →</a></div></div>
+          <div class="gr" id="gr" hidden><div class="big"><b id="gn">4,9</b><span id="gs">★★★★★</span><small id="gc"></small></div><div class="gt"><strong>Ce que disent vos clients sur Google</strong><div class="ch" id="forts"></div><a class="gl" href="#contact">Voir tous les avis sur Google</a></div></div>
           <form id="f"><input placeholder="Votre nom" required><input placeholder="Téléphone" inputmode="tel" required><textarea rows="2" placeholder="Votre besoin (fuite, chauffe-eau, salle de bain…)"></textarea><button class="btn b3" type="submit" style="padding:11px">Envoyer ma demande</button><div class="ok" id="ok">Demande reçue : elle arrive tout de suite sur votre téléphone (voir à droite).</div></form>
         </div>
       </div>
       <div class="cap">Sur téléphone comme sur ordinateur</div>
     </div>
-    <div class="side">
-      <div class="phone"><div class="screen">
-        <div class="notif" id="n1"><b>🔔 Nouvelle demande de devis</b><span>Fuite sous évier · Limoges · il y a 2 min</span></div>
-        <div class="notif n2"><b>📞 Appel manqué traité par l'assistant</b><span>Chauffe-eau en panne · rappel demain 9 h</span></div>
-        <div class="dash"><div class="r"><b>Mme Dupuy</b><span class="st b">À rappeler</span></div><div class="r"><b>M. Faure</b><span class="st c">Devis envoyé</span></div><div class="r"><b>Salle de bain</b><span class="st a">Chantier gagné</span></div></div>
-      </div></div>
-      <div class="cap">Ce que vous voyez sur votre téléphone (exemple)</div>
+    <div class="side"></div>
+  </div>
+</div></section>
+
+<section id="offre"><div class="wrap">
+  <h2>Ce que ça vous coûte</h2>
+  <p class="lead">Un devis, comme vous en faites tous les jours.</p>
+  <div class="devis">
+    <div class="paper">
+      <div class="hd"><b id="dvTitre">Devis n°1</b><span id="dvPour">pour votre entreprise</span></div>
+      <table>
+        <tr><td>Site de plombier : hébergement et nom de domaine</td><td>inclus</td></tr>
+        <tr><td>Demande de devis en ligne, en 30 secondes</td><td>inclus</td></tr>
+        <tr><td>Alerte à chaque demande, par SMS ou WhatsApp</td><td>inclus</td></tr>
+        <tr><td>Tableau de bord de vos demandes</td><td>inclus</td></tr>
+        <tr><td>Fiche Google optimisée, vos avis mis en avant</td><td>inclus</td></tr>
+        <tr><td>Mise en place par Valentin</td><td>offerte</td></tr>
+        <tr class="tot"><td>1er mois</td><td>0,00 €</td></tr>
+        <tr class="tot big"><td>Ensuite, par mois</td><td>4,99 €</td></tr>
+      </table>
+      <div class="fine">Sans engagement. Pour arrêter, un SMS suffit.</div>
+    </div>
+    <div class="why">
+      <p>4,99 € par mois, garanti à vie.</p>
+      <p>Je démarre avec les premiers plombiers de la région. En échange de votre confiance, votre prix ne bougera jamais, même quand il passera à 9,99 € pour les suivants.</p>
+      <p>Je m'occupe de tout : vous me donnez vos services et deux ou trois photos, le reste est fait.</p>
+      <p class="sig">Si le site vous plaît, un mot à un collègue plombier me suffit comme remerciement.</p>
     </div>
   </div>
 </div></section>
 
+<section class="alt"><div class="wrap">
+  <h2>Pour aller plus loin, quand vous voulez</h2>
+  <p class="lead">Rien à payer maintenant. Dites-moi ce qui vous serait utile : je construis dans l'ordre des demandes, et le premier mois de chaque option sera offert.</p>
+  <div class="opts">
+    <div class="opt"><div><h3>Du devis à la facture en deux clics <span class="soon">à venir</span></h3><p>Vous saisissez le chantier une fois. La facture est prête, rangée, et exportable pour votre comptable.</p></div><button class="btn b4" data-k="devis-facture" aria-pressed="false">Ça m'intéresse</button></div>
+    <div class="opt"><div><h3>L'assistant qui décroche à votre place <span class="soon">à venir</span></h3><p>Quand vous êtes sous l'évier, il prend le besoin et propose un créneau. Il dit toujours qu'il est un assistant virtuel.</p></div><button class="btn b4" data-k="assistant-appels" aria-pressed="false">Ça m'intéresse</button></div>
+    <div class="opt"><div><h3>Rappels d'entretien annuel <span class="soon">à venir</span></h3><p>Vos clients de chaudière sont prévenus tout seuls. Vous gardez un revenu régulier.</p></div><button class="btn b4" data-k="rappels-entretien" aria-pressed="false">Ça m'intéresse</button></div>
+    <div class="opt"><div><h3>Un avis Google après chaque chantier <span class="soon">à venir</span></h3><p>Un SMS au client satisfait, avec le lien direct. Votre note monte sans que vous y pensiez.</p></div><button class="btn b4" data-k="avis-google" aria-pressed="false">Ça m'intéresse</button></div>
+    <div class="opt"><div><h3>Planning et fiches clients <span class="soon">à venir</span></h3><p>Adresse, historique, photos avant et après : tout est au même endroit.</p></div><button class="btn b4" data-k="planning-clients" aria-pressed="false">Ça m'intéresse</button></div>
+  </div>
+</div></section>
+
 <div class="cta" id="contact"><div class="wrap">
-  <h2>On essaie ensemble, le 1er mois est offert ?</h2>
-  <p>Un appel ou un SMS suffit. Je suis Valentin, je m'occupe de tout et je réponds personnellement.</p>
-  <div class="btns"><a class="btn b1" href="tel:+33645309953">Appeler Valentin · 06 45 30 99 53</a><a class="btn b2" id="smsBtn" href="sms:+33645309953">M'écrire un SMS</a></div>
+  <h2>Répondez OUI, je prépare tout.</h2>
+  <p>Je suis Valentin, je suis de Limoges et je réponds moi-même. Un SMS suffit : je vous rappelle pour recueillir vos services et vos photos.</p>
+  <div class="btns"><a class="btn b1" id="ctaOui2" href="sms:+33645309953">Je le veux, 1er mois offert</a><a class="btn b2" href="tel:+33645309953">Plutôt appeler : 06 45 30 99 53</a></div>
 </div></div>
 
 <footer><div class="wrap">Valentin · 13 rue Gambetta, Condat-sur-Vienne · Maquette fournie à titre d'exemple, informations issues de sources publiques, aucun avis reproduit. Pas d'intérêt ? Répondez simplement « STOP » et je ne vous recontacte pas.</div></footer>
-<div class="sticky"><a class="btn b1" href="tel:+33645309953">Appeler</a><a class="btn b3" id="smsSt" href="sms:+33645309953">SMS</a></div>
+<div class="sticky"><a class="btn b1" id="ctaOui3" href="sms:+33645309953">Je le veux, 1er mois offert</a></div>
 
 <script>
 (function(){
@@ -226,33 +272,42 @@ footer{padding:26px 0 90px;color:var(--mut);font-size:13px;text-align:center}
   function g(k){return (q.get(k)||'').trim().slice(0,120)}
   function list(k,d){var v=g(k);return v?v.split(',').map(function(s){return s.trim()}).filter(Boolean).slice(0,6):d}
   var n=g('n'),v=g('v'),t=g('t').replace(/[^0-9+ ]/g,''),p=g('p');
-  var GC='valentinmaquette';/* code GoatCounter, ex. 'monsite' */
+  var GC='valentinmaquette';
   function slug(s){return (s||'inconnu').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)}
-  function hit(path,ev){if(!GC)return;try{var i=new Image();i.src='https://'+GC+'.goatcounter.com/count?p='+encodeURIComponent(path)+'&t='+encodeURIComponent(n||'inconnu')+'&r='+encodeURIComponent(document.referrer||'')+'&s='+[screen.width,screen.height,window.devicePixelRatio||1].join(',')+(ev?'&e=true':'')+'&rnd='+Math.random().toString(36).slice(2)}catch(e){}}
-  if(GC){hit('/vue/'+slug(n));
-    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var hr=a.getAttribute('href')||'';if(hr.indexOf('tel:')===0)hit('/clic-appel/'+slug(n),true);else if(hr.indexOf('sms:')===0)hit('/clic-sms/'+slug(n),true);else if(a.type==='submit')hit('/demande-devis/'+slug(n),true)});}
+  function hit(path,ev,title){if(!GC)return;try{var i=new Image();i.src='https://'+GC+'.goatcounter.com/count?p='+encodeURIComponent(path)+'&t='+encodeURIComponent(title||n||'inconnu')+'&r='+encodeURIComponent(document.referrer||'')+'&s='+[screen.width,screen.height,window.devicePixelRatio||1].join(',')+(ev?'&e=true':'')+'&rnd='+Math.random().toString(36).slice(2)}catch(e){}}
+  var S=slug(n);
+  if(GC){hit('/vue/'+S);
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;
+      var hr=a.getAttribute('href')||'';
+      if(a.id&&a.id.indexOf('ctaOui')===0)hit('/oui/'+S,true,(n||'inconnu')+' : OUI');
+      else if(a.dataset&&a.dataset.k){if(a.getAttribute('aria-pressed')!=='true')hit('/option/'+a.dataset.k+'/'+S,true,(n||'inconnu')+' : '+a.dataset.k)}
+      else if(a.id==='dmGo')hit('/demo-assistant/'+S,true);
+      else if(hr.indexOf('tel:')===0)hit('/clic-appel/'+S,true);
+      else if(hr.indexOf('sms:')===0)hit('/clic-sms/'+S,true);
+      else if(a.type==='submit')hit('/demande-devis/'+S,true)});}
 
   var s=list('s',['Dépannage urgent','Fuites et réparations','Chauffe-eau','Salle de bain']);
   var f=list('f',['Intervention rapide','Devis clair avant travaux','Travail soigné']);
   var r=parseFloat(g('r').replace(',','.')),c=parseInt(g('c'),10);
   function $(i){return document.getElementById(i)}
+  var ville=v||'Limoges';
   if(n){
     document.title=n+' – votre site, proposition';
-    $('tag').textContent='Proposition préparée pour '+n;
-    $('h1').innerHTML='';
-    $('h1').appendChild(document.createTextNode((p?p+', u':'U')+'n appel manqué, c\'est un chantier '));
-    var em=document.createElement('em');em.textContent='qui part chez le voisin.';$('h1').appendChild(em);
-    $('mt').textContent='Un aperçu pour '+n+' : site, alertes et tableau de bord';
+    $('tag').textContent='Préparé pour '+n;
+    $('mt').textContent='Voici le site de '+n;
     $('lg').textContent=n;
     $('mh').textContent=n+(v?', plombier à '+v:', plombier');
     $('url').textContent=n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.fr';
+    $('dvPour').textContent='pour '+n;
   }
+  $('phLead').textContent='Mme Dupuy · Fuite sous évier · '+ville;
   if(r>0&&r<=5){$('gr').hidden=false;$('gn').textContent=String(r).replace('.',',');$('gs').textContent='★★★★★'.slice(0,Math.round(r));$('gc').textContent=c>0?c+' avis Google':'avis Google';var e=$('rate');e.hidden=false;e.textContent='★ '+String(r).replace('.',',')+'/5'+(c>0?' · '+c+' avis Google':'')}
   s.forEach(function(x){var d=document.createElement('div');d.textContent=x.charAt(0).toUpperCase()+x.slice(1);$('sv').appendChild(d)});
   f.forEach(function(x){var d=document.createElement('span');d.textContent=x;$('forts').appendChild(d)});
   if(t){var a=$('tel');a.href='tel:'+t.replace(/ /g,'');a.textContent=t}
-  var body=encodeURIComponent('Bonjour Valentin, ça m\'intéresse'+(n?' ('+n+')':'')+', pouvez-vous me rappeler ?');
-  ['smsBtn','smsSt'].forEach(function(i){$(i).href='sms:+33645309953?&body='+body});
+  var body=encodeURIComponent('OUI, ça m\'intéresse'+(n?' ('+n+')':'')+'. Je veux le site à 4,99 €/mois, 1er mois offert.');
+  ['ctaOui','ctaOui2','ctaOui3'].forEach(function(i){$(i).href='sms:+33645309953?&body='+body});
+  document.querySelectorAll('.opt button').forEach(function(b){b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Noté, merci':'Ça m\'intéresse'})});
   $('f').addEventListener('submit',function(ev){ev.preventDefault();$('ok').style.display='block'});
 })();
 </script>
