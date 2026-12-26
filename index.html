@@ -284,7 +284,34 @@ footer{padding:26px 0 96px;color:var(--ardoise);font-size:14px;background:#fff}
       else if(a.id==='dmGo')hit('/demo-assistant/'+S,true);
       else if(hr.indexOf('tel:')===0)hit('/clic-appel/'+S,true);
       else if(hr.indexOf('sms:')===0)hit('/clic-sms/'+S,true);
-      else if(a.type==='submit')hit('/demande-devis/'+S,true)});}
+      else if(a.type==='submit')hit('/demande-devis/'+S,true)},true);}
+
+  /* ---- alerte de visite (envoyée à Valentin) ---- */
+  var NOTIFY='';/* adresse du script Google, à renseigner */
+  var NK='8f11faf4071d2743';
+  var GO='https://valentindarthout-cell.github.io/maquette/go.html';
+  var OPT={'devis-facture':'du devis à la facture en deux clics','assistant-appels':'l\'assistant qui décroche à votre place','rappels-entretien':'les rappels d\'entretien annuel','avis-google':'les avis Google après chaque chantier','planning-clients':'le planning et les fiches clients'};
+  var SIG='\n\nBien cordialement,\nValentin\n06 45 30 99 53';
+  function suite(ev,o){
+    if(ev==='oui')return 'Bonjour,\n\nMerci beaucoup pour votre confiance, c\'est un plaisir. Pour préparer votre site, j\'ai seulement besoin de vos services principaux, de votre zone d\'intervention et de deux ou trois photos si vous en avez.\n\nJe peux vous appeler quand cela vous arrange : à quel moment seriez-vous disponible ?'+SIG;
+    if(ev==='option')return 'Bonjour,\n\nMerci de m\'avoir indiqué que '+(OPT[o]||'cette option')+' pourrait vous servir. C\'est noté : je construis en priorité ce que les plombiers me demandent. Je vous tiens au courant, et le premier mois reste offert.'+SIG;
+    return 'Bonjour,\n\nC\'est Valentin, de Limoges. Je ne veux surtout pas vous déranger dans votre journée. Si la maquette vous a parlé, je reste disponible pour répondre à vos questions.\n\nMon seul but est de vous faire gagner du temps sur le papier et sur le téléphone, pour que vous restiez concentré sur votre métier.\n\nJe peux mettre le site en place pour vous, le premier mois est offert. Ensuite, c\'est 4,99 € par mois, sans engagement, et vous arrêtez quand vous voulez.\n\nSi cela vous intéresse, répondez-moi ou appelez-moi. Sinon, STOP, et je ne vous dérange plus.'+SIG;
+  }
+  try{if(q.get('me')==='1')localStorage.setItem('vdme','1')}catch(e){}
+  function notify(ev,o){
+    if(!NOTIFY)return;
+    try{if(localStorage.getItem('vdme'))return}catch(e){}
+    try{var k='vd-'+ev+(o||'');if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
+    var tl=t.replace(/ /g,'');
+    var l=GO+'?'+(tl?'t='+encodeURIComponent(tl)+'&':'')+'b='+encodeURIComponent(suite(ev,o));
+    var u=NOTIFY+'?k='+NK+'&n='+encodeURIComponent(n||'Un plombier')+'&ev='+ev+'&o='+encodeURIComponent(OPT[o]||'')+'&tel='+encodeURIComponent(tl)+'&l='+encodeURIComponent(l);
+    try{fetch(u,{mode:'no-cors'}).catch(function(){})}catch(e){}
+  }
+  setTimeout(function(){notify('vue')},6000);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;
+    if(a.id&&a.id.indexOf('ctaOui')===0)notify('oui');
+    else if(a.dataset&&a.dataset.k&&a.getAttribute('aria-pressed')!=='true')notify('option',a.dataset.k);
+    else if(a.type==='submit')notify('demo')},true);
 
   var s=list('s',['Dépannage urgent','Fuites et réparations','Chauffe-eau','Salle de bain']);
   var f=list('f',['Intervention rapide','Devis clair avant travaux','Travail soigné']);
@@ -304,7 +331,7 @@ footer{padding:26px 0 96px;color:var(--ardoise);font-size:14px;background:#fff}
   if(r>0&&r<=5){$('gr').hidden=false;$('gn').textContent=String(r).replace('.',',');$('gs').textContent='★★★★★'.slice(0,Math.round(r));$('gc').textContent=c>0?c+' avis Google':'avis Google';var e=$('rate');e.hidden=false;e.textContent='★ '+String(r).replace('.',',')+'/5'+(c>0?' · '+c+' avis Google':'')}
   s.forEach(function(x){var d=document.createElement('div');d.textContent=x.charAt(0).toUpperCase()+x.slice(1);$('sv').appendChild(d)});
   f.forEach(function(x){var d=document.createElement('span');d.textContent=x;$('forts').appendChild(d)});
-  if(t){var a=$('tel');a.href='tel:'+t.replace(/ /g,'');a.textContent=t}
+  if(t){var a=$('tel');var tt=t.replace(/ /g,'');a.href='tel:'+tt;a.textContent=/^0\d{9}$/.test(tt)?tt.replace(/(\d{2})(?=\d)/g,'$1 '):t}
   var body=encodeURIComponent('OUI, ça m\'intéresse'+(n?' ('+n+')':'')+'. Je veux le site à 4,99 €/mois, 1er mois offert.');
   ['ctaOui','ctaOui2','ctaOui3'].forEach(function(i){$(i).href='sms:+33645309953?&body='+body});
   document.querySelectorAll('.opt button').forEach(function(b){b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Noté, merci':'Ça m\'intéresse'})});

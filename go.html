@@ -4,7 +4,7 @@
 <h1>SMS prêt à envoyer</h1><p id="w"></p><pre id="t"></pre><a class="b" id="g" href="#">Ouvrir Messages</a><p style="margin-top:14px">Si Messages ne s'ouvre pas tout seul, appuie sur le bouton, puis relis le texte et envoie.</p>
 <script>
 var q=new URLSearchParams(location.search),n=(q.get("t")||"").replace(/[^+\d]/g,""),b=q.get("b")||"";
-document.getElementById("w").textContent=n?("Destinataire : "+n):"Numéro manquant";
+document.getElementById("w").textContent=n?("Destinataire : "+n):"Choisissez le destinataire dans Messages, le texte est prêt.";
 document.getElementById("t").textContent=b;
 var u="sms:"+n+"&body="+encodeURIComponent(b);
 document.getElementById("g").href=u;
